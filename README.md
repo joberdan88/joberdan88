@@ -1,8 +1,8 @@
 #  Hi, I'm Jonas Oberdan  
 
- **Senior Full Stack Developer** |  **Data Science**  
+ **Full Stack Developer** |  **Data Science**  
 
-I have over 10 years of experience in building and maintaining enterprise applications. My expertise combines **full stack development**, **data-driven decision-making**, and **automation systems**.  
+I have years of experience in building and maintaining enterprise applications. My expertise combines **full stack development**, **data-driven decision-making**, and **automation systems**.  
 
  I enjoy creating scalable applications, integrating APIs, and leveraging cloud solutions to deliver real impact.  
 
